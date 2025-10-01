@@ -1,0 +1,45 @@
+﻿<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="KalkulatorWalutowy.MainPage"
+             Title="Exchange">
+
+    <VerticalStackLayout Padding="20" Spacing="20">
+        <Label Text="Home" FontSize="26" FontAttributes="Bold" />
+
+        <Entry x:Name="AmountEntry"
+               Placeholder="kwota w PLN"
+               Keyboard="Numeric"
+               FontSize="16"/>
+
+        <VerticalStackLayout Spacing="15">
+
+            <HorizontalStackLayout Spacing="10">
+                <RadioButton x:Name="EurRadio" Content="EUR" Value="EUR" IsChecked="True"/>
+                <Label Text="Kurs:" VerticalOptions="Center"/>
+                <Entry x:Name="EurRate" Text="4,5" WidthRequest="60" Keyboard="Numeric"/>
+            </HorizontalStackLayout>
+
+            <HorizontalStackLayout Spacing="10">
+                <RadioButton x:Name="UsdRadio" Content="USD" Value="USD"/>
+                <Label Text="Kurs:" VerticalOptions="Center"/>
+                <Entry x:Name="UsdRate" Text="4" WidthRequest="60" Keyboard="Numeric"/>
+            </HorizontalStackLayout>
+
+            <HorizontalStackLayout Spacing="10">
+                <RadioButton x:Name="GbpRadio" Content="GBP" Value="GBP"/>
+                <Label Text="Kurs:" VerticalOptions="Center"/>
+                <Entry x:Name="GbpRate" Text="4,2" WidthRequest="60" Keyboard="Numeric"/>
+            </HorizontalStackLayout>
+
+        </VerticalStackLayout>
+
+        <Button Text="Przelicz"
+                BackgroundColor="#673DE6"
+                TextColor="White"
+                FontSize="18"
+                HeightRequest="50"
+                Clicked="OnCalculateClicked"/>
+
+        <Entry x:Name="ResultEntry" FontSize="16"/>
+    </VerticalStackLayout>
+</ContentPage>
